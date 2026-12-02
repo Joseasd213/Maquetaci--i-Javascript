@@ -5,6 +5,8 @@ body {
     font-family: sans-serif;
     margin: 0;
     padding: 0;
+    display: flex;
+    justify-content: center;
 }
 
 /*Container*/
@@ -262,6 +264,7 @@ header{
     width: 195px;
     padding-left: 28px;
     margin-top: 0;
+    display: flex;
 }
 
 .footer-bottom p {
@@ -478,12 +481,15 @@ nav a {
 /*Footer*/
 
 footer {
+    left: 1px;
     background-color: #EBEBEB;
     padding: 10px 0;
+    width: 100%;
+    position: absolute;
 }
 
 .footer-bottom {
-    max-width: 1200px;
     display: flex;
+    padding-right: 500px;
     justify-content: flex-end;
 }
