@@ -131,7 +131,7 @@ header{
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 4px 12px;
+    padding: 1px 12px;
     border-radius: 4px;
     background-color: #F2F2F2;
     font-weight: 400;
@@ -141,10 +141,14 @@ header{
 }
 
 .hero-search-item-button button {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 2%;
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: 20px 48px;
+    padding: 14px 48px;
     border: none;
     border-radius: 6px;
     background-color: #2F80ED;
@@ -353,6 +357,7 @@ header{
 .gallery-2-sydney h3{
     font-weight: 600;
     font-size: 20px;
+    margin: 0;
     line-height: 100%;
     letter-spacing: 0%;
 }
@@ -373,6 +378,7 @@ header{
 }
 
 .gallery-2-restaurants h3{
+    margin: 0;
     font-weight: 600;
     font-size: 20px;
     line-height: 100%;
@@ -396,6 +402,7 @@ header{
 
 .gallery-2-scnery h3{
     font-weight: 600;
+    margin: 0;
     font-size: 20px;
     line-height: 100%;
     letter-spacing: 0%;
